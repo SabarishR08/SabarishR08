@@ -2,12 +2,13 @@
 
 # Sabarish R
 
-### Cybersecurity Engineer & Applied AI Systems Builder
+### Applied AI & Cybersecurity
 **B.Tech CSBS '28 · Panimalar Engineering College, Chennai**
 
 <p align="center">
-  Cybersecurity & Applied AI engineer focused on <b>LLM security guardrails</b>, <b>SOC automation</b>, and <b>email threat forensics</b>.<br/>
-  6x Intern · IEEE Conference Author · 3rd Place National Finalist at HCLTech AMPlified AI Challenge · Top 5% TryHackMe.
+  I build tools to detect phishing emails, secure AI agents and check whether a language model's answers match its sources.<br/>
+  I led Team PERCEPTRON to third place nationally at HCLTech AMPlified with
+  <a href="https://sabarishr08-blog.vercel.app/posts/pathfinder-ai-adaptive-learning-engine">PathFinder AI</a>.
 </p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+hardened+systems%2C+AI+agent+firewalls%2C+and+SOC+engines;3rd+Place+National+Finalist+%E2%80%94+HCLTech+AMPlified+AI+Challenge;Top+5%25+Globally+on+TryHackMe+%C2%B7+Platinum+League;SIH+2026+Flagship+%E2%80%94+AI+Email+Forensics+%26+Threat+Intelligence;6x+Intern+across+Security%2C+DevOps%2C+ML%2C+and+Enterprise+Cloud)](https://sabarishr08.vercel.app)
@@ -221,8 +222,9 @@
 
 ---
 
-## ✍️ Technical Articles ([sabarishr08-blog.vercel.app](https://sabarishr08-blog.vercel.app))
+## ✍️ [Cybersecurity and applied AI articles](https://sabarishr08-blog.vercel.app)
 
+- 🎥 [**CaptureKit for Windows**](https://sabarishr08-blog.vercel.app/posts/capturekit-local-screen-recorder) — How I kept recording controls out of screen captures.
 - 📱 [**Edge LLM Bench: Which Local Model Fits Which Machine**](https://sabarishr08-blog.vercel.app/posts/edge-llm-bench) — Benchmarking local Ollama models on consumer hardware: TTFT, RAM footprint, and MMLU accuracy.
 - 🛡️ [**MCP Guardian: 24h Build for AI Agent Tool Security**](https://sabarishr08-blog.vercel.app/posts/mcp-guardian-rush-hour-24h) — Defending Model Context Protocol tool calls from prompt injection and poisoning.
 - 🧠 [**VeriGround: Claim-Level Hallucination Detection in RAG**](https://sabarishr08-blog.vercel.app/posts/veriground-rag-hallucination-detection) — Decomposing responses into atomic propositions with NLI verification.
