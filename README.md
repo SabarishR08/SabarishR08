@@ -8,10 +8,10 @@
 <p align="center">
   I build tools to detect phishing emails, secure AI agents, and verify ML outputs against evidence.<br/>
   <b>HCLTech AMPlified S2 (Cybersecurity):</b> Rank #84 · 600/600 · Top 300 &nbsp;|&nbsp;
-  <b>S1 (AI & ML):</b> Round 2 #3 (Team PERCEPTRON) · #10 Individual Rank
+  <b>S1 (AI & ML):</b> Individual Rank #10 · Team PERCEPTRON placed 3rd in Round 2
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+Applied+AI+%E2%80%94+LLM+Security+%E2%80%A2+Digital+Forensics;HCLTech+AMPlified+S2+CTF+%C2%B7+Rank+%2384+(600%2F600)+%C2%B7+Top+300;HCLTech+AMPlified+S1+%C2%B7+R2+%233+Team+%C2%B7+%2310+Individual+Rank;Top+5%25+Globally+on+TryHackMe+%C2%B7+Platinum+League;PathFinder+AI+%C2%B7+LLM+Guardian+%C2%B7+MailForensic+AI+%C2%B7+DocShield+AI)](https://sabarishr08.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+Applied+AI+%E2%80%94+LLM+Security+%E2%80%A2+Digital+Forensics;HCLTech+AMPlified+S2+CTF+%C2%B7+Rank+%2384+(600%2F600)+%C2%B7+Top+300;HCLTech+AMPlified+S1+%C2%B7+Individual+Rank+%2310+%C2%B7+Round+2+Team+Rank+%233;Top+5%25+Globally+on+TryHackMe+%C2%B7+Platinum+League;PathFinder+AI+%C2%B7+LLM+Guardian+%C2%B7+MailForensic+AI+%C2%B7+DocShield+AI)](https://sabarishr08.vercel.app)
 
 <p align="center">
   <a href="https://sabarishr08.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sabarishr08.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
@@ -36,10 +36,10 @@
       Cleared all 6 challenges across web exploitation, layered encodings, blind boolean oracles, SQLite subqueries, and multi-protocol PCAP forensics. Advancing to Stage 03: Security Toolkit Projects.
     </td>
     <td width="50%" valign="top">
-      <b>🥉 HCLTech AMPlified Season 1 — AI & ML Challenge</b><br/>
-      <sub>Round 2 #3 (Team PERCEPTRON) · #10 Individual Rank (1,215 tokens)</sub>
+      <b>HCLTech AMPlified Season 1 — AI & ML Challenge</b><br/>
+      <sub>Individual Rank #10 (1,215 tokens) · Round 2 team rank #3</sub>
       <br/><br/>
-      Team Lead of a 5-member squad shortlisted Top 25 of 4,839 students across 97 colleges. Built <b>PathFinder AI</b> — 211-skill DAG with a 32MB ONNX bi-encoder lifting Recall@5 from 56.9% → 93.8%.
+      I led our five-person team, PERCEPTRON, in building <b>PathFinder AI</b>. We were one of 25 teams selected to pitch to HCLTech. We mapped 211 skills and improved Recall@5 from 56.9% to 93.8% with a 32 MB ONNX model.
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@
         <code>Python</code> <code>PyTorch</code> <code>ONNX</code> <code>FastAPI</code>
       </td>
       <td>
-        • <b>HCLTech AMPlified S1 (R2 #3 Team · #10 Individual)</b>: evidence-based skill verification across a 211-skill prerequisite DAG scheduled with Kahn's algorithm.<br/>
+        • <b>3rd in Round 2 of HCLTech AMPlified S1</b> with Team PERCEPTRON. Used Kahn's algorithm to order prerequisites across 211 skills.<br/>
         • Fine-tuned bi-encoder lifted Recall@5 from <b>56.9% → 93.8%</b> (32MB on-device ONNX model).
       </td>
       <td>
