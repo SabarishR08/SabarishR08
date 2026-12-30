@@ -2,20 +2,20 @@
 
 # Sabarish R
 
-### Applied AI & Cybersecurity
-**B.Tech CSBS '28 · Panimalar Engineering College, Chennai**
+### Cybersecurity & Applied AI
+**B.Tech CSBS '28 · CGPA 8.19/10 · Panimalar Engineering College, Chennai**
 
 <p align="center">
-  I build tools to detect phishing emails, secure AI agents and check whether a language model's answers match its sources.<br/>
-  I led Team PERCEPTRON to 3rd in Round 2 (team) and finished 10th overall individually at HCLTech AMPlified Season 1 with
-  <a href="https://sabarishr08-blog.vercel.app/posts/pathfinder-ai-adaptive-learning-engine">PathFinder AI</a>.
+  I build tools to detect phishing emails, secure AI agents, and verify ML outputs against evidence.<br/>
+  <b>HCLTech AMPlified S2 (Cybersecurity):</b> Rank #84 · 600/600 · Top 300 &nbsp;|&nbsp;
+  <b>S1 (AI & ML):</b> Round 2 #3 (Team PERCEPTRON) · #10 Individual Rank
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+hardened+systems%2C+AI+agent+firewalls%2C+and+SOC+engines;3rd+Place+National+Finalist+%E2%80%94+HCLTech+AMPlified+AI+Challenge;Top+5%25+Globally+on+TryHackMe+%C2%B7+Platinum+League;SIH+2026+Flagship+%E2%80%94+AI+Email+Forensics+%26+Threat+Intelligence;6x+Intern+across+Security%2C+DevOps%2C+ML%2C+and+Enterprise+Cloud)](https://sabarishr08.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+Applied+AI+%E2%80%94+LLM+Security+%E2%80%A2+Digital+Forensics;HCLTech+AMPlified+S2+CTF+%C2%B7+Rank+%2384+(600%2F600)+%C2%B7+Top+300;HCLTech+AMPlified+S1+%C2%B7+R2+%233+Team+%C2%B7+%2310+Individual+Rank;Top+5%25+Globally+on+TryHackMe+%C2%B7+Platinum+League;PathFinder+AI+%C2%B7+LLM+Guardian+%C2%B7+MailForensic+AI+%C2%B7+DocShield+AI)](https://sabarishr08.vercel.app)
 
 <p align="center">
   <a href="https://sabarishr08.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sabarishr08.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://sabarishr08-blog.vercel.app"><img src="https://img.shields.io/badge/Tech_Blog-sabarishr08--blog.vercel.app-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Blog" /></a>&nbsp;&nbsp;
+  <a href="https://sabarishr08-blog.vercel.app"><img src="https://img.shields.io/badge/Writeups-sabarishr08--blog.vercel.app-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Blog" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sabarishr08/"><img src="https://img.shields.io/badge/LinkedIn-Sabarish_R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://tryhackme.com/p/SabarishR08"><img src="https://img.shields.io/badge/TryHackMe-Top_5%25_Platinum-C1272D?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>&nbsp;&nbsp;
   <a href="mailto:sabarishr1087@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -30,47 +30,62 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🥉 Round 2 #3 (Team) · #10 Overall — HCLTech AMPlified Season 1</b><br/>
-      <sub>Team Lead · Team PERCEPTRON · Top 25 of 4,839 registered students nationally across 97 colleges</sub>
+      <b>🛡️ HCLTech AMPlified Season 2 — Cybersecurity</b><br/>
+      <sub>Rank #84 · 600/600 · 6/6 CTF Cleared · Top 300 Level 2 Qualifier</sub>
       <br/><br/>
-      Built <b>PathFinder AI</b> — an evidence-based skill verification DAG engine with an on-device 32MB bi-encoder lifting Recall@5 from 56.9% → 93.8%.
+      Cleared all 6 challenges across web exploitation, layered encodings, blind boolean oracles, SQLite subqueries, and multi-protocol PCAP forensics. Advancing to Stage 03: Security Toolkit Projects.
     </td>
     <td width="50%" valign="top">
-      <b>🛡️ Global Top 5% — TryHackMe</b><br/>
-      <sub>Platinum League · 44-Day Active Streak · 48+ Rooms Cleared</sub>
+      <b>🥉 HCLTech AMPlified Season 1 — AI & ML Challenge</b><br/>
+      <sub>Round 2 #3 (Team PERCEPTRON) · #10 Individual Rank (1,215 tokens)</sub>
       <br/><br/>
-      Hands-on offensive & defensive security: Active Directory exploitation, Wireshark packet analysis, Snort IDS rules, and PE reverse engineering.
+      Team Lead of a 5-member squad shortlisted Top 25 of 4,839 students across 97 colleges. Built <b>PathFinder AI</b> — 211-skill DAG with a 32MB ONNX bi-encoder lifting Recall@5 from 56.9% → 93.8%.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>📜 IEEE Conference Author</b><br/>
-      <sub>3rd ICAICCIT 2025 (Co-Sponsored by IEEE Delhi Section)</sub>
+      <b>🔥 Global Top 5% — TryHackMe</b><br/>
+      <sub>Platinum League · 44-Day Active Streak · 48+ Rooms Cleared</sub>
       <br/><br/>
-      Author of <i>"Unmasking QRishing: Modern Cyber Vectors"</i> and first author of <b>VeriGround</b> (claim-level RAG hallucination auditing).
+      Hands-on offensive & defensive security: Active Directory exploitation, Wireshark packet analysis, Snort IDS rules, and PE reverse engineering.
     </td>
     <td width="50%" valign="top">
-      <b>💼 6x Practical Internships & Awards</b><br/>
-      <sub>DevOps · AI Threat Detection · Full Stack · Enterprise Cloud</sub>
+      <b>📜 IEEE Author & Practical Internships</b><br/>
+      <sub>3rd ICAICCIT 2025 · Learnix Labs Featured Outstanding Intern</sub>
       <br/><br/>
-      Awarded <b>Featured Outstanding Intern</b> at Learnix Labs (July 2026). Prior roles across Shentinelix Sphere, SmartBridge, ServiceNow, and TANSAM.
+      Author of <i>"Unmasking QRishing"</i> and first author of <b>VeriGround</b> (claim-level RAG auditing). Experience across Learnix Labs, Shentinelix Sphere, SmartBridge (MERN), ServiceNow, and TANSAM.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🚀 Flagship & High-Impact Systems
+## 🚀 Flagship Systems
 
 <table>
   <thead>
     <tr>
-      <th width="32%">Project & Architecture</th>
-      <th width="53%">Capabilities & Technical Moat</th>
-      <th width="15%">Links</th>
+      <th width="30%">Project & Stack</th>
+      <th width="53%">Capabilities & Measurable Impact</th>
+      <th width="17%">Links</th>
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>
+        <b>🎯 PathFinder AI</b><br/>
+        <i>Adaptive Learning Engine</i><br/>
+        <code>Python</code> <code>PyTorch</code> <code>ONNX</code> <code>FastAPI</code>
+      </td>
+      <td>
+        • <b>HCLTech AMPlified S1 (R2 #3 Team · #10 Individual)</b>: evidence-based skill verification across a 211-skill prerequisite DAG scheduled with Kahn's algorithm.<br/>
+        • Fine-tuned bi-encoder lifted Recall@5 from <b>56.9% → 93.8%</b> (32MB on-device ONNX model).
+      </td>
+      <td>
+        <a href="https://github.com/SabarishR08/PathFinder-ai"><img src="https://img.shields.io/badge/Repo-PathFinder--ai-181717?style=flat-square&logo=github" alt="PathFinder AI repo" /></a><br/>
+        <a href="https://sabarishr08-blog.vercel.app/posts/pathfinder-ai-adaptive-learning-engine"><img src="https://img.shields.io/badge/Writeup-Blog-111111?style=flat-square&logo=nextdotjs" alt="PathFinder AI writeup" /></a>
+      </td>
+    </tr>
     <tr>
       <td>
         <b>🛡️ LLM Guardian</b><br/>
@@ -79,57 +94,40 @@
       </td>
       <td>
         • <b>10 real-time detectors</b> defending against prompt injection, PII leakage, toxicity, and malicious URLs.<br/>
-        • <b>Model Context Protocol (MCP) tool-call security</b>: stops tool poisoning, unauthorized lateral tool invocation, and data exfiltration.<br/>
-        • Verdict pipeline (<code>allow</code> / <code>sanitize</code> / <code>quarantine</code> / <code>block</code>) with Redis telemetry and a live SOC HUD.
+        • <b>MCP tool-call security</b>: stops tool poisoning, unauthorized lateral invocation, and data exfiltration with <code>allow / sanitize / quarantine / block</code> verdicts.
       </td>
       <td>
-        <a href="https://github.com/SabarishR08/llm-guardian"><img src="https://img.shields.io/badge/Repo-llm--guardian-181717?style=flat-square&logo=github" alt="llm-guardian repository" /></a>
+        <a href="https://github.com/SabarishR08/llm-guardian"><img src="https://img.shields.io/badge/Repo-llm--guardian-181717?style=flat-square&logo=github" alt="llm-guardian repo" /></a><br/>
+        <a href="https://sabarishr08-blog.vercel.app/posts/llm-prompt-security-middleware"><img src="https://img.shields.io/badge/Writeup-Blog-111111?style=flat-square&logo=nextdotjs" alt="LLM Guardian writeup" /></a>
       </td>
     </tr>
     <tr>
       <td>
         <b>🔍 MailForensic AI</b><br/>
-        <i>Email Threat Forensics (SIH Flagship)</i><br/>
+        <i>Email Threat Forensics</i><br/>
         <code>Python</code> <code>Flask</code> <code>XGBoost</code> <code>DistilBERT</code>
       </td>
       <td>
-        • <b>Adaptive ML Phishing Ensemble</b> (XGBoost + LightGBM + DistilBERT at <b>98.9% accuracy</b>) trained on 30k+ emails.<br/>
-        • Real-time <b>SPF / DKIM / DMARC authentication forensics</b>, per-hop geolocation route tracing, and multi-source threat fusion.<br/>
-        • Live interactive global threat map, automated forensic PDF reporting, and URL-guard browser extension.
+        • Trained on <b>30,000+ emails</b> with a DistilBERT ensemble achieving <b>98.4% F1 score</b>.<br/>
+        • Real-time <b>SPF / DKIM / DMARC</b> authentication forensics, per-hop geolocation tracing, automated forensic PDF reports, and threat map.
       </td>
       <td>
-        <a href="https://github.com/SabarishR08/mailforensic-ai"><img src="https://img.shields.io/badge/Repo-mailforensic--ai-181717?style=flat-square&logo=github" alt="mailforensic-ai repository" /></a><br/>
+        <a href="https://github.com/SabarishR08/mailforensic-ai"><img src="https://img.shields.io/badge/Repo-mailforensic--ai-181717?style=flat-square&logo=github" alt="mailforensic-ai repo" /></a><br/>
         <a href="https://sih26106-email-forensics.onrender.com/dashboard"><img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=flat-square" alt="mailforensic-ai live demo" /></a>
       </td>
     </tr>
     <tr>
       <td>
-        <b>⚡ AutoTriage</b><br/>
-        <i>Autonomous Error Observability & Fixes</i><br/>
-        <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code>
+        <b>🧾 DocShield AI</b><br/>
+        <i>Document Verification & Fraud Guard</i><br/>
+        <code>Python</code> <code>FastAPI</code> <code>OCR</code> <code>ML</code>
       </td>
       <td>
-        • Autonomous backend observability platform that ingests production error logs and parses exception traces.<br/>
-        • <b>Source Correlation Engine</b>: maps runtime stack traces directly to GitHub repository source lines via Git AST.<br/>
-        • Synthesizes root-cause analyses and automatically drafts deploy-ready bug-fix Pull Requests on GitHub.
+        • Automated receipt and document authenticity verification pipeline with multi-stage anomaly checks.<br/>
+        • Reduced incorrect approvals from <b>11 → 0</b> across <b>159 evaluated receipts</b>.
       </td>
       <td>
-        <a href="https://github.com/SabarishR08/autotriage"><img src="https://img.shields.io/badge/Repo-autotriage-181717?style=flat-square&logo=github" alt="autotriage repository" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🎯 PathFinder AI</b><br/>
-        <i>Evidence-Based Learning Engine</i><br/>
-        <code>Next.js 16</code> <code>TypeScript</code> <code>PyTorch</code> <code>ONNX</code>
-      </td>
-      <td>
-        • <b>HCLTech AMPlified S1 (R2 #3 Team · #10 Overall)</b> platform: maps demonstrated GitHub/LeetCode proof across a 211-skill prerequisite DAG.<br/>
-        • Scheduled with Kahn's topological sort for optimum learning progression.<br/>
-        • Fine-tuned bi-encoder boosted course retrieval Recall@5 from 56.9% → 93.8% (shipped as a 32MB on-device ONNX model).
-      </td>
-      <td>
-        <a href="https://lnkd.in/p/gUuyRsi9"><img src="https://img.shields.io/badge/Demo_Video-LinkedIn-0A66C2?style=flat-square&logo=linkedin" alt="PathFinder AI demo video on LinkedIn" /></a>
+        <a href="https://github.com/SabarishR08/DocShield-AI"><img src="https://img.shields.io/badge/Repo-DocShield--AI-181717?style=flat-square&logo=github" alt="DocShield-AI repo" /></a>
       </td>
     </tr>
     <tr>
@@ -139,28 +137,27 @@
         <code>Python</code> <code>PyTorch</code> <code>NLI</code> <code>FAISS</code>
       </td>
       <td>
-        • Deconstructs LLM responses into atomic factual propositions and audits each against retrieved context passages.<br/>
-        • Weighted fusion of semantic embeddings, named-entity co-occurrence, and Natural Language Inference (NLI).<br/>
-        • Yields granular Supported / Unsupported verdicts with citation tracing to neutralize RAG hallucinations.
+        • Decomposes LLM responses into atomic factual claims and audits each against retrieved context passages.<br/>
+        • Weighted fusion of semantic similarity, entity overlap, and NLI producing Supported / Unsupported verdicts.
       </td>
       <td>
-        <a href="https://github.com/SabarishR08/VeriGround"><img src="https://img.shields.io/badge/Repo-VeriGround-181717?style=flat-square&logo=github" alt="VeriGround repository" /></a>
+        <a href="https://github.com/SabarishR08/VeriGround"><img src="https://img.shields.io/badge/Repo-VeriGround-181717?style=flat-square&logo=github" alt="VeriGround repo" /></a><br/>
+        <a href="https://sabarishr08-blog.vercel.app/posts/veriground-rag-hallucination-detection"><img src="https://img.shields.io/badge/Writeup-Blog-111111?style=flat-square&logo=nextdotjs" alt="VeriGround writeup" /></a>
       </td>
     </tr>
     <tr>
       <td>
         <b>📊 Edge LLM Bench</b><br/>
-        <i>Local Model Profiler & Hardware Advisor</i><br/>
+        <i>Local Model Profiler</i><br/>
         <code>Python</code> <code>FastAPI</code> <code>Ollama</code> <code>Flutter</code>
       </td>
       <td>
-        • Profiles installed local LLMs (TTFT, tokens/sec, latency, peak RAM, MMLU accuracy) on low-compute machines.<br/>
-        • Heuristic recommendation engine identifying optimal models and quantizations for target hardware.<br/>
-        • Wi-Fi controlled benchmarking via Flutter Android companion app.
+        • Profiles local Ollama LLMs (TTFT, tokens/sec, peak RAM, MMLU accuracy) on consumer hardware.<br/>
+        • Hardware-aware recommendation engine with Wi-Fi controlled Flutter companion app.
       </td>
       <td>
-        <a href="https://github.com/SabarishR08/edge-llm-bench"><img src="https://img.shields.io/badge/Repo-edge--llm--bench-181717?style=flat-square&logo=github" alt="edge-llm-bench repository" /></a><br/>
-        <a href="https://sabarishr08-blog.vercel.app/posts/edge-llm-bench"><img src="https://img.shields.io/badge/Article-Blog-111111?style=flat-square&logo=nextdotjs" alt="Edge LLM Bench Blog Post" /></a>
+        <a href="https://github.com/SabarishR08/edge-llm-bench"><img src="https://img.shields.io/badge/Repo-edge--llm--bench-181717?style=flat-square&logo=github" alt="edge-llm-bench repo" /></a><br/>
+        <a href="https://sabarishr08-blog.vercel.app/posts/edge-llm-bench"><img src="https://img.shields.io/badge/Writeup-Blog-111111?style=flat-square&logo=nextdotjs" alt="Edge LLM Bench writeup" /></a>
       </td>
     </tr>
   </tbody>
@@ -172,20 +169,20 @@
 
 <table>
   <tr>
-    <td width="25%"><b>AI / ML & Guardrails</b></td>
-    <td><code>Model Context Protocol (MCP)</code> <code>Prompt Injection Defense</code> <code>PII Masking</code> <code>PyTorch</code> <code>Scikit-learn</code> <code>XGBoost</code> <code>LightGBM</code> <code>Hugging Face</code> <code>RAG / FAISS</code> <code>ONNX</code></td>
+    <td width="25%"><b>Languages</b></td>
+    <td><code>Python</code> <code>Java</code> <code>SQL</code> <code>Shell Scripting</code></td>
   </tr>
   <tr>
-    <td width="25%"><b>Cybersecurity & SOC</b></td>
-    <td><code>Kali Linux</code> <code>Wireshark</code> <code>Snort IDS</code> <code>MITRE ATT&CK</code> <code>Active Directory</code> <code>OWASP Top 10</code> <code>RFC 5322 Forensics</code> <code>SIEM</code></td>
+    <td width="25%"><b>Security & Systems</b></td>
+    <td><code>Linux</code> <code>Wireshark</code> <code>tshark</code> <code>Snort IDS</code> <code>Nginx</code> <code>UFW</code> <code>Docker</code> <code>Git</code> <code>GitHub Actions</code> <code>Google Cloud Run</code></td>
   </tr>
   <tr>
-    <td width="25%"><b>Backend & Data</b></td>
-    <td><code>Python (FastAPI, Flask)</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code> <code>RESTful APIs</code></td>
+    <td width="25%"><b>AI & Backend</b></td>
+    <td><code>PyTorch</code> <code>scikit-learn</code> <code>XGBoost</code> <code>DistilBERT</code> <code>ONNX</code> <code>FastAPI</code> <code>Flask</code> <code>PostgreSQL</code> <code>Redis</code> <code>MCP</code></td>
   </tr>
   <tr>
-    <td width="25%"><b>DevOps & Cloud</b></td>
-    <td><code>Linux / Bash</code> <code>systemd</code> <code>Nginx</code> <code>UFW</code> <code>Docker</code> <code>Google Cloud Run</code> <code>GitHub Actions CI/CD</code> <code>Vercel</code> <code>Render</code></td>
+    <td width="25%"><b>Web Development</b></td>
+    <td><code>MongoDB</code> <code>Express.js</code> <code>React</code> <code>Node.js</code> <code>REST APIs</code> <code>Socket.IO</code></td>
   </tr>
 </table>
 
@@ -196,25 +193,24 @@
 <table width="100%">
   <tr>
     <td width="55%" valign="top">
-      <h4>Recent Experience</h4>
+      <h4>Experience</h4>
       <ul>
-        <li><b>Linux & DevOps Intern</b> — Learnix Labs <i>(Jun–Jul 2026)</i><br/><sub>Automated Bash health monitors, custom systemd units behind hardened Nginx reverse proxy + UFW. Recognized as Featured Outstanding Intern.</sub></li>
-        <li><b>Full Stack Developer Intern</b> — SmartBridge × AICTE <i>(Dec 2025–Jan 2026)</i><br/><sub>MERN freelancing marketplace with JWT auth, Socket.io chat, and indexed MongoDB architecture.</sub></li>
+        <li><b>Linux & DevOps Intern</b> — Learnix Labs <i>(Jun–Jul 2026)</i><br/><sub>Automated shell health monitors, custom systemd units behind Nginx reverse proxy + UFW. Awarded Featured Outstanding Intern.</sub></li>
+        <li><b>Full Stack Developer Intern</b> — SmartBridge × AICTE <i>(Dec 2025–Jan 2026)</i><br/><sub>Built a MERN application with 16 REST API endpoints, JWT auth, and real-time Socket.IO chat.</sub></li>
         <li><b>Cybersecurity Intern</b> — Shentinelix Sphere <i>(Sep–Dec 2025)</i><br/><sub>AI threat detection pipelines, LLM prompt guardrails, PII redaction, and SOC log forensics.</sub></li>
-        <li><b>ServiceNow Admin Intern</b> — ServiceNow <i>(Jun–Jul 2025)</i><br/><sub>Automated enterprise ITSM workflows (Incident, Problem, Change, Request) and Flow Designer.</sub></li>
+        <li><b>Cybersecurity Intern</b> — TANSAM (TIDCO & Siemens) <i>(Apr–May 2025)</i><br/><sub>Trained a scikit-learn phishing email classifier (92% accuracy on 1,000+ emails) integrated with the Gmail API.</sub></li>
       </ul>
     </td>
     <td width="45%" valign="top">
       <h4>Verified Certifications</h4>
       <ul>
-        <li>✓ <b>Microsoft Certified: Azure AI Fundamentals (AI-900)</b></li>
+        <li>✓ <b>Microsoft Azure AI Fundamentals (AI-900)</b></li>
         <li>✓ <b>ServiceNow Certified System Administrator (CSA)</b></li>
+        <li>✓ <b>Google Cybersecurity Specialization</b></li>
         <li>✓ <b>Machine Learning Specialization</b> — DeepLearning.AI / Stanford</li>
-        <li>✓ <b>Google Cybersecurity Specialization</b> — Google</li>
+        <li>✓ <b>TryHackMe Platinum League</b> — Top 5% Globally</li>
         <li>✓ <b>Claude Code in Action</b> — Anthropic</li>
-        <li>✓ <b>MongoDB Node.js Developer Path</b> — SmartBridge / MongoDB</li>
-        <li>✓ <b>Google IT Support Specialization</b> — Google</li>
-        <li>✓ <b>Postman API Fundamentals – Student Expert</b> — Postman</li>
+        <li>✓ <b>Postman API Fundamentals — Student Expert</b></li>
       </ul>
     </td>
   </tr>
@@ -222,13 +218,15 @@
 
 ---
 
-## ✍️ [Cybersecurity and applied AI articles](https://sabarishr08-blog.vercel.app)
+## ✍️ [Latest Writeups](https://sabarishr08-blog.vercel.app)
 
-- 🎥 [**CaptureKit for Windows**](https://sabarishr08-blog.vercel.app/posts/capturekit-local-screen-recorder) — How I kept recording controls out of screen captures.
-- 📱 [**Edge LLM Bench: Which Local Model Fits Which Machine**](https://sabarishr08-blog.vercel.app/posts/edge-llm-bench) — Benchmarking local Ollama models on consumer hardware: TTFT, RAM footprint, and MMLU accuracy.
-- 🛡️ [**MCP Guardian: 24h Build for AI Agent Tool Security**](https://sabarishr08-blog.vercel.app/posts/mcp-guardian-rush-hour-24h) — Defending Model Context Protocol tool calls from prompt injection and poisoning.
-- 🧠 [**VeriGround: Claim-Level Hallucination Detection in RAG**](https://sabarishr08-blog.vercel.app/posts/veriground-rag-hallucination-detection) — Decomposing responses into atomic propositions with NLI verification.
+- 🏆 [**HCLTech AMPlified Season 2 CTF (Rank 84 · 600/600): Top 300 writeup**](https://sabarishr08-blog.vercel.app/posts/hcl-ctf-round-2-web-pcap-writeup) — All 6/6 challenges dissected: DOM leaks, layered encodings, binary-search oracles, SQLite subqueries, and `libpcap` covert channels.
+- 🎯 [**PathFinder AI: Evidence-Based Adaptive Learning Engine**](https://sabarishr08-blog.vercel.app/posts/pathfinder-ai-adaptive-learning-engine) — 211-skill DAG, Kahn's scheduling, and 32MB ONNX bi-encoder (Recall@5: 56.9% → 93.8%).
+- 🛡️ [**LLM Prompt Security Middleware & MCP Guardrails**](https://sabarishr08-blog.vercel.app/posts/llm-prompt-security-middleware) — Real-time detection pipeline for prompt injection and agent tool-call security.
 - ✉️ [**SIH 2026: Deep Email Forensics and ML Phishing Ensembles**](https://sabarishr08-blog.vercel.app/posts/sih-2026-email-forensics) — RFC 5322 header forensics and multi-model phishing classification.
+- 🧠 [**VeriGround: Claim-Level Hallucination Detection in RAG**](https://sabarishr08-blog.vercel.app/posts/veriground-rag-hallucination-detection) — Atomic proposition decomposition with NLI verification.
+- 📊 [**Edge LLM Bench: Which Local Model Fits Which Machine**](https://sabarishr08-blog.vercel.app/posts/edge-llm-bench) — Benchmarking local Ollama models on consumer hardware.
+- 🎥 [**CaptureKit for Windows**](https://sabarishr08-blog.vercel.app/posts/capturekit-local-screen-recorder) — Keeping recording controls out of screen captures.
 
 ---
 
@@ -248,12 +246,12 @@
 ![Snake animation](https://raw.githubusercontent.com/SabarishR08/SabarishR08/output/github-snake-dark.svg)
 
 <p align="center">
-  <sub>Open to security engineering, AI guardrails, and backend infrastructure roles & research.</sub>
+  <sub>Open to cybersecurity, AI security, and software engineering internship opportunities.</sub>
 </p>
 
 <p align="center">
   <a href="https://sabarishr08.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;
-  <a href="https://sabarishr08-blog.vercel.app"><img src="https://img.shields.io/badge/Tech_Blog-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Blog" /></a>&nbsp;&nbsp;
+  <a href="https://sabarishr08-blog.vercel.app"><img src="https://img.shields.io/badge/Writeups-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Blog" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sabarishr08/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://tryhackme.com/p/SabarishR08"><img src="https://img.shields.io/badge/TryHackMe-C1272D?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>&nbsp;&nbsp;
   <a href="mailto:sabarishr1087@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
