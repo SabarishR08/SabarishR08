@@ -7,7 +7,7 @@
 
 <p align="center">
   I build tools to detect phishing emails, secure AI agents and check whether a language model's answers match its sources.<br/>
-  I led Team PERCEPTRON to third place nationally at HCLTech AMPlified with
+  I led Team PERCEPTRON to 3rd in Round 2 (team) and finished 10th overall individually at HCLTech AMPlified Season 1 with
   <a href="https://sabarishr08-blog.vercel.app/posts/pathfinder-ai-adaptive-learning-engine">PathFinder AI</a>.
 </p>
 
@@ -30,7 +30,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🥉 3rd Place — HCLTech AMPlified (AI Challenge Season 1)</b><br/>
+      <b>🥉 Round 2 #3 (Team) · #10 Overall — HCLTech AMPlified Season 1</b><br/>
       <sub>Team Lead · Team PERCEPTRON · Top 25 of 4,839 registered students nationally across 97 colleges</sub>
       <br/><br/>
       Built <b>PathFinder AI</b> — an evidence-based skill verification DAG engine with an on-device 32MB bi-encoder lifting Recall@5 from 56.9% → 93.8%.
@@ -124,7 +124,7 @@
         <code>Next.js 16</code> <code>TypeScript</code> <code>PyTorch</code> <code>ONNX</code>
       </td>
       <td>
-        • <b>HCLTech AMPlified 3rd Place</b> platform: maps demonstrated GitHub/LeetCode proof across a 211-skill prerequisite DAG.<br/>
+        • <b>HCLTech AMPlified S1 (R2 #3 Team · #10 Overall)</b> platform: maps demonstrated GitHub/LeetCode proof across a 211-skill prerequisite DAG.<br/>
         • Scheduled with Kahn's topological sort for optimum learning progression.<br/>
         • Fine-tuned bi-encoder boosted course retrieval Recall@5 from 56.9% → 93.8% (shipped as a 32MB on-device ONNX model).
       </td>
